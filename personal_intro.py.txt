@@ -1,0 +1,18 @@
+ Personal Introduction Program
+
+print("Hello! Welcome to the Personal Introduction Program\n")
+
+name = input("What is your name? ")
+age = input("How old are you? ")
+hobby = input("What is your favorite hobby? ")
+city = input("Which city are you from? ")
+
+print("\n Nice to meet you!")
+print("Here is a little introduction about you:\n")
+
+print(f" Name  : {name}")
+print(f" Age   : {age}")
+print(f" Hobby : {hobby}")
+print(f" City  : {city}")
+
+print(f"\n Welcome {name}! Enjoy learning and keep doing what you love! ")
